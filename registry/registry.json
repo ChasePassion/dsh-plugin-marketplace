@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T03:44:59.531Z",
+  "updatedAt": "2026-12-19T11:28:35.240Z",
   "plugins": [
     {
       "id": "mole",
@@ -39,18 +39,21 @@
       "id": "our-free-model",
       "origin": "community",
       "name": "@ebony-vinyl/dsh-our-free-model",
-      "summary": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 …",
-      "description": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 LobsterAI、Qoder、TRAE、Cline、Loomy、Raccoon、MiniMax、ZCode、Gemini 十个账号渠道（原有匿名免费通道保留）（登录、账号池、积分领取、本地 OpenAI 网关与局域网转发、数据看板与运行日志），六页毛玻璃界面统一呈现。",
+      "summary": "Our Free Model (OFM) — 本地 AI 模型网关，支持桌面应用、独立服务和 DeepSeek Harness (DSH) 插件",
+      "description": "Our Free Model (OFM) — 本地 AI 模型网关，支持桌面应用、独立服务和 DeepSeek Harness (DSH) 插件。统一接入免费模型、账号渠道与自带 API Key 的模型，提供 OpenAI 兼容接口和用量统计。",
       "author": {
         "name": "ebony-vinyl",
         "url": "https://www.npmjs.com/~ebony-vinyl"
       },
       "license": "MIT",
       "tags": [
-        "free-model",
-        "llm-provider"
+        "ofm",
+        "llm-gateway",
+        "openai-compatible",
+        "desktop-app",
+        "self-hosted"
       ],
-      "version": "3.1.0",
+      "version": "3.1.5",
       "package": "@ebony-vinyl/dsh-our-free-model",
       "entry": {
         "id": "our-free-model",
@@ -62,8 +65,8 @@
       "repository": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "icon": "https://avatars.githubusercontent.com/Ebony-Vinyl?size=96",
       "stars": 58537,
-      "publishedAt": "2026-12-13T02:01:08.332Z",
-      "updatedAt": "2026-12-13T02:01:08.332Z"
+      "publishedAt": "2026-12-19T06:46:07.525Z",
+      "updatedAt": "2026-12-19T06:46:07.525Z"
     },
     {
       "id": "@next-ai-drawio-dsh",
@@ -209,7 +212,7 @@
         "multi-agent",
         "agents"
       ],
-      "version": "0.4.13",
+      "version": "0.4.14",
       "package": "ds-bot",
       "entry": {
         "id": "ds-bot",
@@ -221,37 +224,8 @@
       "repository": "https://github.com/Fei-Craft/DS-Bot",
       "icon": "https://avatars.githubusercontent.com/Fei-Craft?size=96",
       "stars": 9136,
-      "publishedAt": "2026-12-15T11:14:13.662Z",
-      "updatedAt": "2026-12-15T11:14:13.662Z"
-    },
-    {
-      "id": "claude-artifacts",
-      "origin": "community",
-      "name": "dsh-claude-artifacts",
-      "summary": "DeepSeek Harness plugin: What the baoyu-design plugins share: the Artifacts page in the sidebar, and comments from th…",
-      "description": "DeepSeek Harness plugin: What the baoyu-design plugins share: the Artifacts page in the sidebar, and comments from their editors reaching the agent.",
-      "author": {
-        "name": "jimliu",
-        "url": "https://www.npmjs.com/~jimliu"
-      },
-      "license": "SEE LICENSE IN LICENSE",
-      "tags": [
-        "artifacts"
-      ],
-      "version": "2.16.0",
-      "package": "dsh-claude-artifacts",
-      "entry": {
-        "id": "claude-artifacts",
-        "name": "dsh-claude-artifacts",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/JimLiu/baoyu-design",
-      "repository": "https://github.com/JimLiu/baoyu-design",
-      "icon": "https://avatars.githubusercontent.com/JimLiu?size=96",
-      "stars": 6131,
-      "publishedAt": "2026-11-13T08:07:30.603Z",
-      "updatedAt": "2026-11-13T08:07:30.603Z"
+      "publishedAt": "2026-12-19T09:03:26.130Z",
+      "updatedAt": "2026-12-19T09:03:26.130Z"
     },
     {
       "id": "claude-data",
@@ -1715,8 +1689,8 @@
       "id": "catalog",
       "origin": "community",
       "name": "dsh-plugin-catalog",
-      "summary": "The DeepSeek Harness plugin catalog (16186 entries) · DeepSeek Harness 插件目录",
-      "description": "The DeepSeek Harness plugin catalog (16186 entries) · DeepSeek Harness 插件目录",
+      "summary": "The DeepSeek Harness plugin catalog (16390 entries) · DeepSeek Harness 插件目录",
+      "description": "The DeepSeek Harness plugin catalog (16390 entries) · DeepSeek Harness 插件目录",
       "author": {
         "name": "fkysly",
         "url": "https://www.npmjs.com/~fkysly"
@@ -1726,7 +1700,7 @@
         "catalog",
         "registry"
       ],
-      "version": "2026.1218.36904",
+      "version": "2026.1219.37535",
       "package": "dsh-plugin-catalog",
       "entry": {
         "id": "catalog",
@@ -1738,15 +1712,15 @@
       "repository": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
       "icon": "https://avatars.githubusercontent.com/awesome-dsh-plugin?size=96",
       "stars": 193,
-      "publishedAt": "2026-12-18T07:48:56.309Z",
-      "updatedAt": "2026-12-18T07:48:56.309Z"
+      "publishedAt": "2026-12-19T07:57:19.661Z",
+      "updatedAt": "2026-12-19T07:57:19.661Z"
     },
     {
       "id": "updates",
       "origin": "community",
       "name": "dsh-plugin-updates",
-      "summary": "Per-plugin update notes for the DeepSeek Harness plugin catalog (16186 entries) · 插件更新说明数据",
-      "description": "Per-plugin update notes for the DeepSeek Harness plugin catalog (16186 entries) · 插件更新说明数据",
+      "summary": "Per-plugin update notes for the DeepSeek Harness plugin catalog (16390 entries) · 插件更新说明数据",
+      "description": "Per-plugin update notes for the DeepSeek Harness plugin catalog (16390 entries) · 插件更新说明数据",
       "author": {
         "name": "fkysly",
         "url": "https://www.npmjs.com/~fkysly"
@@ -1756,7 +1730,7 @@
         "changelog",
         "releases"
       ],
-      "version": "2026.1218.36904",
+      "version": "2026.1219.37535",
       "package": "dsh-plugin-updates",
       "entry": {
         "id": "updates",
@@ -1768,8 +1742,8 @@
       "repository": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
       "icon": "https://avatars.githubusercontent.com/awesome-dsh-plugin?size=96",
       "stars": 193,
-      "publishedAt": "2026-12-18T07:46:05.100Z",
-      "updatedAt": "2026-12-18T07:46:05.100Z"
+      "publishedAt": "2026-12-19T07:56:57.681Z",
+      "updatedAt": "2026-12-19T07:56:57.681Z"
     },
     {
       "id": "whale-musume",
@@ -1906,7 +1880,7 @@
       "tags": [
         "pet"
       ],
-      "version": "1.3.10",
+      "version": "1.4.0",
       "package": "@ssamurias/dsh-fish",
       "entry": {
         "id": "fish",
@@ -1918,8 +1892,41 @@
       "repository": "https://github.com/mochi-fish/dsh-fish",
       "icon": "https://avatars.githubusercontent.com/mochi-fish?size=96",
       "stars": 175,
-      "publishedAt": "2026-12-16T15:29:36.590Z",
-      "updatedAt": "2026-12-16T15:29:36.590Z"
+      "publishedAt": "2026-12-19T10:16:17.858Z",
+      "updatedAt": "2026-12-19T10:16:17.858Z"
+    },
+    {
+      "id": "undo-savepoint",
+      "origin": "community",
+      "name": "dsh-undo-savepoint",
+      "summary": "DSH undo/rollback system: snapshot config files on change, undo/redo the last action from the WebUI or by chat, and r…",
+      "description": "DSH undo/rollback system: snapshot config files on change, undo/redo the last action from the WebUI or by chat, and roll back broken plugin trees without reinstalling. Works even when DSH fails to boot (offline CLI + GUI).",
+      "author": {
+        "name": "lire1131",
+        "url": "https://www.npmjs.com/~lire1131"
+      },
+      "license": "MIT",
+      "tags": [
+        "undo",
+        "redo",
+        "rollback",
+        "snapshot",
+        "backup"
+      ],
+      "version": "0.5.6",
+      "package": "dsh-undo-savepoint",
+      "entry": {
+        "id": "undo-savepoint",
+        "name": "dsh-undo-savepoint",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/lire1131/dsh-undo-savepoint",
+      "repository": "https://github.com/lire1131/dsh-undo-savepoint",
+      "icon": "https://avatars.githubusercontent.com/lire1131?size=96",
+      "stars": 166,
+      "publishedAt": "2026-12-19T05:19:49.027Z",
+      "updatedAt": "2026-12-19T05:19:49.027Z"
     },
     {
       "id": "ds-harness-remote",
@@ -2013,6 +2020,69 @@
       "stars": 151,
       "publishedAt": "2026-12-14T11:26:31.246Z",
       "updatedAt": "2026-12-14T11:26:31.246Z"
+    },
+    {
+      "id": "open-market",
+      "origin": "community",
+      "name": "dsh-open-market",
+      "summary": "Discover and manage community plugins in DeepSeek Harness with search, grouped favorites, version switching and updates.",
+      "description": "Discover and manage community plugins in DeepSeek Harness with search, grouped favorites, version switching and updates.",
+      "author": {
+        "name": "polang233",
+        "url": "https://www.npmjs.com/~polang233"
+      },
+      "license": "GPL-3.0-only",
+      "tags": [
+        "plugin-market",
+        "plugin-index"
+      ],
+      "version": "0.5.2",
+      "package": "dsh-open-market",
+      "entry": {
+        "id": "open-market",
+        "name": "dsh-open-market",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://dshopen.org/",
+      "repository": "https://github.com/polang233/dsh-plugin-index",
+      "icon": "https://avatars.githubusercontent.com/polang233?size=96",
+      "stars": 145,
+      "publishedAt": "2026-12-18T06:52:12.534Z",
+      "updatedAt": "2026-12-18T06:52:12.534Z"
+    },
+    {
+      "id": "super-kanban",
+      "origin": "community",
+      "name": "dsh-super-kanban",
+      "summary": "DSH AI 任务看板：从会话提取任务，跟踪进度和验收",
+      "description": "DSH AI 任务看板：从会话提取任务，跟踪进度和验收。 / AI task board for DSH: turn sessions into tasks, track progress, and review deliverables.",
+      "author": {
+        "name": "mspd",
+        "url": "https://www.npmjs.com/~mspd"
+      },
+      "license": "MIT",
+      "tags": [
+        "kanban",
+        "task-tracking",
+        "project-management",
+        "ai-agent",
+        "session"
+      ],
+      "version": "0.12.7",
+      "package": "dsh-super-kanban",
+      "entry": {
+        "id": "super-kanban",
+        "name": "dsh-super-kanban",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/topmindspace/dsh-super-kanban#readme",
+      "repository": "https://github.com/topmindspace/dsh-super-kanban",
+      "icon": "https://avatars.githubusercontent.com/topmindspace?size=96",
+      "stars": 141,
+      "publishedAt": "2026-12-14T15:40:25.131Z",
+      "updatedAt": "2026-12-14T15:40:25.131Z"
     },
     {
       "id": "im-connect",
@@ -2194,7 +2264,7 @@
         "audit",
         "junk-files"
       ],
-      "version": "1.9.19",
+      "version": "1.9.20",
       "package": "dsh-sweeper",
       "entry": {
         "id": "sweeper",
@@ -2206,8 +2276,8 @@
       "repository": "https://github.com/Dushiqi1987/dsh-sweeper",
       "icon": "https://avatars.githubusercontent.com/Dushiqi1987?size=96",
       "stars": 102,
-      "publishedAt": "2026-12-19T01:32:34.637Z",
-      "updatedAt": "2026-12-19T01:32:34.637Z"
+      "publishedAt": "2026-12-19T04:27:40.629Z",
+      "updatedAt": "2026-12-19T04:27:40.629Z"
     },
     {
       "id": "envoy-dsh",
@@ -2293,7 +2363,7 @@
         "multi-account",
         "failover"
       ],
-      "version": "3.4.5",
+      "version": "3.5.2",
       "package": "dsh-xdpool",
       "entry": {
         "id": "xdpool",
@@ -2305,8 +2375,8 @@
       "repository": "https://github.com/XDTrees/dsh-xdpool",
       "icon": "https://avatars.githubusercontent.com/XDTrees?size=96",
       "stars": 99,
-      "publishedAt": "2026-12-18T17:51:03.714Z",
-      "updatedAt": "2026-12-18T17:51:03.714Z"
+      "publishedAt": "2026-12-19T10:48:50.510Z",
+      "updatedAt": "2026-12-19T10:48:50.510Z"
     },
     {
       "id": "bili-subagent",
@@ -2512,7 +2582,7 @@
         "prompt-caching",
         "conversation-history"
       ],
-      "version": "0.8.24",
+      "version": "0.8.25",
       "package": "dsh-compaction-weave",
       "entry": {
         "id": "compaction-weave",
@@ -2524,8 +2594,8 @@
       "repository": "https://github.com/NightFrost42/dsh-compaction-weave",
       "icon": "https://avatars.githubusercontent.com/NightFrost42?size=96",
       "stars": 84,
-      "publishedAt": "2026-12-18T08:32:33.491Z",
-      "updatedAt": "2026-12-18T08:32:33.491Z"
+      "publishedAt": "2026-12-19T04:33:09.070Z",
+      "updatedAt": "2026-12-19T04:33:09.070Z"
     },
     {
       "id": "claude-preset",
@@ -2829,7 +2899,7 @@
         "opencode-go",
         "llm"
       ],
-      "version": "0.7.3",
+      "version": "0.7.4",
       "package": "dsh-opencode-go",
       "entry": {
         "id": "opencode-go",
@@ -2841,8 +2911,8 @@
       "repository": "https://github.com/Duskriver/dsh-opencode-go",
       "icon": "https://avatars.githubusercontent.com/Duskriver?size=96",
       "stars": 67,
-      "publishedAt": "2026-12-16T19:12:04.455Z",
-      "updatedAt": "2026-12-16T19:12:04.455Z"
+      "publishedAt": "2026-12-19T03:42:06.267Z",
+      "updatedAt": "2026-12-19T03:42:06.267Z"
     },
     {
       "id": "modsearch",
@@ -3250,7 +3320,7 @@
         "engineering",
         "cad"
       ],
-      "version": "1.6.52",
+      "version": "1.7.0",
       "package": "engiaxis-connector-cad",
       "entry": {
         "id": "engiaxis-connector-cad",
@@ -3262,15 +3332,15 @@
       "repository": "https://github.com/Cai-aa/EngiAxis-Connector",
       "icon": "https://avatars.githubusercontent.com/Cai-aa?size=96",
       "stars": 51,
-      "publishedAt": "2026-12-18T07:02:02.981Z",
-      "updatedAt": "2026-12-18T07:02:02.981Z"
+      "publishedAt": "2026-12-19T10:25:49.422Z",
+      "updatedAt": "2026-12-19T10:25:49.422Z"
     },
     {
       "id": "engiaxis-connector-cae",
       "origin": "community",
       "name": "engiaxis-connector-cae",
-      "summary": "Connect Abaqus, Ansys (Workbench / Fluent / AEDT), COMSOL, CST, ANSA, HyperWorks, Adams, CalculiX, and planned CAE so…",
-      "description": "Connect Abaqus, Ansys (Workbench / Fluent / AEDT), COMSOL, CST, ANSA, HyperWorks, Adams, CalculiX, and planned CAE solvers (STAR-CCM+, FloTHERM, FLAC3D).",
+      "summary": "Connect Abaqus, Ansys (Workbench / Fluent / ICEM CFD / AEDT), COMSOL, CST, ANSA, HyperWorks, Adams, CalculiX, and pla…",
+      "description": "Connect Abaqus, Ansys (Workbench / Fluent / ICEM CFD / AEDT), COMSOL, CST, ANSA, HyperWorks, Adams, CalculiX, and planned CAE solvers (STAR-CCM+, FloTHERM, FLAC3D).",
       "author": {
         "name": "gofly",
         "url": "https://www.npmjs.com/~gofly"
@@ -3281,7 +3351,7 @@
         "engineering",
         "cae"
       ],
-      "version": "1.6.52",
+      "version": "1.7.0",
       "package": "engiaxis-connector-cae",
       "entry": {
         "id": "engiaxis-connector-cae",
@@ -3293,8 +3363,8 @@
       "repository": "https://github.com/Cai-aa/EngiAxis-Connector",
       "icon": "https://avatars.githubusercontent.com/Cai-aa?size=96",
       "stars": 51,
-      "publishedAt": "2026-12-18T07:01:26.107Z",
-      "updatedAt": "2026-12-18T07:01:26.107Z"
+      "publishedAt": "2026-12-19T10:25:01.412Z",
+      "updatedAt": "2026-12-19T10:25:01.412Z"
     },
     {
       "id": "engiaxis-connector-eda",
@@ -3312,7 +3382,7 @@
         "engineering",
         "eda"
       ],
-      "version": "1.6.52",
+      "version": "1.7.0",
       "package": "engiaxis-connector-eda",
       "entry": {
         "id": "engiaxis-connector-eda",
@@ -3324,15 +3394,15 @@
       "repository": "https://github.com/Cai-aa/EngiAxis-Connector",
       "icon": "https://avatars.githubusercontent.com/Cai-aa?size=96",
       "stars": 51,
-      "publishedAt": "2026-12-18T07:04:51.446Z",
-      "updatedAt": "2026-12-18T07:04:51.446Z"
+      "publishedAt": "2026-12-19T10:26:09.026Z",
+      "updatedAt": "2026-12-19T10:26:09.026Z"
     },
     {
       "id": "engiaxis-connector-suite",
       "origin": "community",
       "name": "engiaxis-connector-suite",
-      "summary": "Complete engineering connector bundle synchronized with EngiAxis across all 29 CAD, CAE, EDA, and Industrial Automati…",
-      "description": "Complete engineering connector bundle synchronized with EngiAxis across all 29 CAD, CAE, EDA, and Industrial Automation desktop software entries.",
+      "summary": "Complete engineering connector bundle synchronized with EngiAxis across all 30 CAD, CAE, EDA, and Industrial Automati…",
+      "description": "Complete engineering connector bundle synchronized with EngiAxis across all 30 CAD, CAE, EDA, and Industrial Automation desktop software entries.",
       "author": {
         "name": "gofly",
         "url": "https://www.npmjs.com/~gofly"
@@ -3345,7 +3415,7 @@
         "cae",
         "eda"
       ],
-      "version": "1.6.52",
+      "version": "1.7.0",
       "package": "engiaxis-connector-suite",
       "entry": {
         "id": "engiaxis-connector-suite",
@@ -3357,8 +3427,8 @@
       "repository": "https://github.com/Cai-aa/EngiAxis-Connector",
       "icon": "https://avatars.githubusercontent.com/Cai-aa?size=96",
       "stars": 51,
-      "publishedAt": "2026-12-18T07:04:04.254Z",
-      "updatedAt": "2026-12-18T07:04:04.254Z"
+      "publishedAt": "2026-12-19T10:25:16.920Z",
+      "updatedAt": "2026-12-19T10:25:16.920Z"
     },
     {
       "id": "cheso-design",
@@ -3407,7 +3477,7 @@
       "tags": [
         "catalog"
       ],
-      "version": "2026.1218.0",
+      "version": "2026.1219.0",
       "package": "dsh-plugin-shop-catalog",
       "entry": {
         "id": "shop-catalog",
@@ -3419,8 +3489,8 @@
       "repository": "https://github.com/LivXue/dsh-plugin-shop",
       "icon": "https://avatars.githubusercontent.com/LivXue?size=96",
       "stars": 48,
-      "publishedAt": "2026-12-18T08:39:17.675Z",
-      "updatedAt": "2026-12-18T08:39:17.675Z"
+      "publishedAt": "2026-12-19T08:13:46.519Z",
+      "updatedAt": "2026-12-19T08:13:46.519Z"
     },
     {
       "id": "vision-router",
@@ -3678,6 +3748,38 @@
       "updatedAt": "2026-11-19T12:08:47.188Z"
     },
     {
+      "id": "help-me-to-ask",
+      "origin": "community",
+      "name": "dsh-help-me-to-ask",
+      "summary": "提问引导（dsh-HelpMe-To-Ask）— 在模型动手前先问清楚目标、交付物与验收标准，整理成任务说明 / Ask before it builds: turn vague requests into a clear task …",
+      "description": "提问引导（dsh-HelpMe-To-Ask）— 在模型动手前先问清楚目标、交付物与验收标准，整理成任务说明 / Ask before it builds: turn vague requests into a clear task sheet for DeepSeek Harness.",
+      "author": {
+        "name": "dorei_hime",
+        "url": "https://www.npmjs.com/~dorei_hime"
+      },
+      "license": "MIT",
+      "tags": [
+        "clarification",
+        "task-brief",
+        "effective-asking",
+        "prompt"
+      ],
+      "version": "1.0.5",
+      "package": "dsh-help-me-to-ask",
+      "entry": {
+        "id": "help-me-to-ask",
+        "name": "dsh-help-me-to-ask",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/DoreiHime/dsh-help-me-to-ask",
+      "repository": "https://github.com/DoreiHime/dsh-help-me-to-ask",
+      "icon": "https://avatars.githubusercontent.com/DoreiHime?size=96",
+      "stars": 36,
+      "publishedAt": "2026-10-26T15:36:40.188Z",
+      "updatedAt": "2026-10-26T15:36:40.188Z"
+    },
+    {
       "id": "plastic-memory",
       "origin": "community",
       "name": "dsh-plastic-memory",
@@ -3825,7 +3927,7 @@
         "model-provider",
         "quota"
       ],
-      "version": "0.8.6",
+      "version": "0.8.7",
       "package": "dsh-connect-doubao",
       "entry": {
         "id": "connect-doubao",
@@ -3837,8 +3939,8 @@
       "repository": "https://github.com/Wahwayhale/dsh-connect-doubao",
       "icon": "https://avatars.githubusercontent.com/Wahwayhale?size=96",
       "stars": 29,
-      "publishedAt": "2026-12-13T10:14:24.682Z",
-      "updatedAt": "2026-12-13T10:14:24.682Z"
+      "publishedAt": "2026-12-19T07:02:29.291Z",
+      "updatedAt": "2026-12-19T07:02:29.291Z"
     },
     {
       "id": "novel-forge",
@@ -3872,6 +3974,39 @@
       "stars": 29,
       "publishedAt": "2026-12-18T11:01:29.160Z",
       "updatedAt": "2026-12-18T11:01:29.160Z"
+    },
+    {
+      "id": "quotemem",
+      "origin": "community",
+      "name": "quotemem",
+      "summary": "Auditable long-term memory for agents: every memory keeps its exact source quote, updates are versioned, and forgetti…",
+      "description": "Auditable long-term memory for agents: every memory keeps its exact source quote, updates are versioned, and forgetting is confirmed.",
+      "author": {
+        "name": "quei",
+        "url": "https://www.npmjs.com/~quei"
+      },
+      "license": "MIT",
+      "tags": [
+        "agent-memory",
+        "memory",
+        "long-term-memory",
+        "opencode",
+        "opencode-plugin"
+      ],
+      "version": "0.6.1",
+      "package": "quotemem",
+      "entry": {
+        "id": "quotemem",
+        "name": "quotemem",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://quotemem.github.io/QuoteMem/",
+      "repository": "https://github.com/QuoteMem/QuoteMem",
+      "icon": "https://avatars.githubusercontent.com/QuoteMem?size=96",
+      "stars": 28,
+      "publishedAt": "2026-12-18T07:25:25.089Z",
+      "updatedAt": "2026-12-18T07:25:25.089Z"
     },
     {
       "id": "deep-ptc-mode",
@@ -4273,7 +4408,7 @@
         "frontend",
         "design"
       ],
-      "version": "2.10.0",
+      "version": "2.10.1",
       "package": "dsh-design-studio",
       "entry": {
         "id": "design-studio",
@@ -4285,8 +4420,8 @@
       "repository": "https://github.com/OrderG-X/dsh-design-studio",
       "icon": "https://avatars.githubusercontent.com/OrderG-X?size=96",
       "stars": 22,
-      "publishedAt": "2026-12-16T21:04:29.083Z",
-      "updatedAt": "2026-12-16T21:04:29.083Z"
+      "publishedAt": "2026-12-19T06:32:07.769Z",
+      "updatedAt": "2026-12-19T06:32:07.769Z"
     },
     {
       "id": "pi-mode",
@@ -4785,7 +4920,7 @@
       "tags": [
         "swarm"
       ],
-      "version": "0.9.41",
+      "version": "0.9.45",
       "package": "@tigaly/dsh-whale-pod",
       "entry": {
         "id": "whale-pod",
@@ -4797,8 +4932,8 @@
       "repository": "https://github.com/tigaly/dsh-agy-swarm",
       "icon": "https://avatars.githubusercontent.com/tigaly?size=96",
       "stars": 16,
-      "publishedAt": "2026-12-19T02:39:47.626Z",
-      "updatedAt": "2026-12-19T02:39:47.626Z"
+      "publishedAt": "2026-12-19T10:46:23.809Z",
+      "updatedAt": "2026-12-19T10:46:23.809Z"
     },
     {
       "id": "checkin-all",
@@ -4818,7 +4953,7 @@
         "signin",
         "sign-in"
       ],
-      "version": "1.5.6",
+      "version": "1.5.7",
       "package": "dsh-checkin-all",
       "entry": {
         "id": "checkin-all",
@@ -4830,8 +4965,8 @@
       "repository": "https://github.com/AIcivilization/dsh-checkin-all",
       "icon": "https://avatars.githubusercontent.com/AIcivilization?size=96",
       "stars": 16,
-      "publishedAt": "2026-12-18T15:18:57.776Z",
-      "updatedAt": "2026-12-18T15:18:57.776Z"
+      "publishedAt": "2026-12-19T08:40:04.746Z",
+      "updatedAt": "2026-12-19T08:40:04.746Z"
     },
     {
       "id": "packycode-api",
@@ -4851,7 +4986,7 @@
         "balance",
         "llm"
       ],
-      "version": "1.8.8",
+      "version": "1.8.9",
       "package": "dsh-packycode-api",
       "entry": {
         "id": "packycode-api",
@@ -4863,8 +4998,8 @@
       "repository": "https://github.com/BaronCyrus/dsh-packycode-api",
       "icon": "https://avatars.githubusercontent.com/BaronCyrus?size=96",
       "stars": 16,
-      "publishedAt": "2026-12-19T01:43:56.467Z",
-      "updatedAt": "2026-12-19T01:43:56.467Z"
+      "publishedAt": "2026-12-19T08:41:19.003Z",
+      "updatedAt": "2026-12-19T08:41:19.003Z"
     },
     {
       "id": "sw-cad",
@@ -5168,7 +5303,7 @@
       "tags": [
         "zotero"
       ],
-      "version": "2.0.0",
+      "version": "2.0.2",
       "package": "dsh-plugin-zotero",
       "entry": {
         "id": "zotero",
@@ -5180,8 +5315,8 @@
       "repository": "https://github.com/peijiping/dsh-plugin-zotero",
       "icon": "https://avatars.githubusercontent.com/peijiping?size=96",
       "stars": 14,
-      "publishedAt": "2026-12-18T15:50:09.524Z",
-      "updatedAt": "2026-12-18T15:50:09.524Z"
+      "publishedAt": "2026-12-19T10:17:18.097Z",
+      "updatedAt": "2026-12-19T10:17:18.097Z"
     },
     {
       "id": "ppt-master-wrapper",
@@ -5215,37 +5350,6 @@
       "stars": 14,
       "publishedAt": "2026-12-18T02:48:48.022Z",
       "updatedAt": "2026-12-18T02:48:48.022Z"
-    },
-    {
-      "id": "superpower",
-      "origin": "community",
-      "name": "@wenaixi/dsh-superpower",
-      "summary": "DeepSeek Harness plugin: 15 obra/superpowers engineering skills, bilingual descriptions, per-skill toggles | DeepSeek…",
-      "description": "DeepSeek Harness plugin: 15 obra/superpowers engineering skills, bilingual descriptions, per-skill toggles | DeepSeek Harness 插件：15 个 obra/superpowers 工程纪律技能，技能描述中英双语自由切换，每一个技能本身自由开关",
-      "author": {
-        "name": "wenxiloveyou",
-        "url": "https://www.npmjs.com/~wenxiloveyou"
-      },
-      "license": "MIT",
-      "tags": [
-        "superpowers",
-        "skills",
-        "methodology"
-      ],
-      "version": "8.1.9",
-      "package": "@wenaixi/dsh-superpower",
-      "entry": {
-        "id": "superpower",
-        "name": "@wenaixi/dsh-superpower",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/Wenaixi/dsh-superpower",
-      "repository": "https://github.com/Wenaixi/dsh-superpower",
-      "icon": "https://avatars.githubusercontent.com/Wenaixi?size=96",
-      "stars": 13,
-      "publishedAt": "2026-12-15T15:33:54.231Z",
-      "updatedAt": "2026-12-15T15:33:54.231Z"
     },
     {
       "id": "xingxi",
@@ -5359,7 +5463,7 @@
         "balance",
         "usage"
       ],
-      "version": "1.34.2",
+      "version": "1.36.0",
       "package": "dsh-bottom-info-bar",
       "entry": {
         "id": "bottom-info-bar",
@@ -5371,8 +5475,8 @@
       "repository": "https://github.com/songoao25/dsh-bottom-info-bar",
       "icon": "https://avatars.githubusercontent.com/songoao25?size=96",
       "stars": 12,
-      "publishedAt": "2026-12-18T16:53:49.243Z",
-      "updatedAt": "2026-12-18T16:53:49.243Z"
+      "publishedAt": "2026-12-19T05:12:24.935Z",
+      "updatedAt": "2026-12-19T05:12:24.935Z"
     },
     {
       "id": "sessions-manager",
@@ -5822,36 +5926,6 @@
       "updatedAt": "2026-09-30T08:03:24.539Z"
     },
     {
-      "id": "coopanion",
-      "origin": "community",
-      "name": "@takboo/dsh-coopanion",
-      "summary": "DeepSeek Whale desktop companion and task notifications for DeepSeek Harness",
-      "description": "DeepSeek Whale desktop companion and task notifications for DeepSeek Harness",
-      "author": {
-        "name": "takboo",
-        "url": "https://www.npmjs.com/~takboo"
-      },
-      "license": "AGPL-3.0-or-later",
-      "tags": [
-        "desktop-pet",
-        "notifications"
-      ],
-      "version": "0.4.27",
-      "package": "@takboo/dsh-coopanion",
-      "entry": {
-        "id": "coopanion",
-        "name": "@takboo/dsh-coopanion",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/takboo/dsh-coopanion#readme",
-      "repository": "https://github.com/takboo/dsh-coopanion",
-      "icon": "https://avatars.githubusercontent.com/takboo?size=96",
-      "stars": 9,
-      "publishedAt": "2026-11-21T12:02:55.727Z",
-      "updatedAt": "2026-11-21T12:02:55.727Z"
-    },
-    {
       "id": "argp",
       "origin": "community",
       "name": "dsh-argp",
@@ -5869,7 +5943,7 @@
         "llm",
         "token-optimization"
       ],
-      "version": "2.5.2",
+      "version": "2.5.3",
       "package": "dsh-argp",
       "entry": {
         "id": "argp",
@@ -5881,8 +5955,8 @@
       "repository": "https://github.com/yoza10635/dsh-argp",
       "icon": "https://avatars.githubusercontent.com/yoza10635?size=96",
       "stars": 9,
-      "publishedAt": "2026-12-16T02:30:46.159Z",
-      "updatedAt": "2026-12-16T02:30:46.159Z"
+      "publishedAt": "2026-12-19T06:51:11.680Z",
+      "updatedAt": "2026-12-19T06:51:11.680Z"
     },
     {
       "id": "connect-doubao-plus",
@@ -6593,39 +6667,6 @@
       "updatedAt": "2026-12-18T05:04:20.234Z"
     },
     {
-      "id": "deepseek-computer-use",
-      "origin": "community",
-      "name": "deepseek-computer-use",
-      "summary": "DeepSeek Harness Windows 桌面操作插件：窗口截图、界面控件树、鼠标键盘、会话授权与操作审计",
-      "description": "DeepSeek Harness Windows 桌面操作插件：窗口截图、界面控件树、鼠标键盘、会话授权与操作审计。欢迎提交 issues 和 PR.",
-      "author": {
-        "name": "stardustlc",
-        "url": "https://www.npmjs.com/~stardustlc"
-      },
-      "license": "MIT",
-      "tags": [
-        "computer-use",
-        "windows",
-        "uia",
-        "desktop-automation",
-        "wgc"
-      ],
-      "version": "0.4.1",
-      "package": "deepseek-computer-use",
-      "entry": {
-        "id": "deepseek-computer-use",
-        "name": "deepseek-computer-use",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/STARDUSTLC666/deepseek-computer-use#readme",
-      "repository": "https://github.com/STARDUSTLC666/deepseek-computer-use",
-      "icon": "https://avatars.githubusercontent.com/STARDUSTLC666?size=96",
-      "stars": 6,
-      "publishedAt": "2026-12-12T10:21:19.645Z",
-      "updatedAt": "2026-12-12T10:21:19.645Z"
-    },
-    {
       "id": "awesome-hud",
       "origin": "community",
       "name": "dsh-awesome-hud",
@@ -6639,7 +6680,7 @@
       "tags": [
         "hud"
       ],
-      "version": "0.25.9",
+      "version": "0.25.10",
       "package": "dsh-awesome-hud",
       "entry": {
         "id": "awesome-hud",
@@ -6651,8 +6692,8 @@
       "repository": "https://github.com/Ycet/dsh-awesome-hud",
       "icon": "https://avatars.githubusercontent.com/Ycet?size=96",
       "stars": 6,
-      "publishedAt": "2026-12-18T18:32:41.454Z",
-      "updatedAt": "2026-12-18T18:32:41.454Z"
+      "publishedAt": "2026-12-19T06:54:15.150Z",
+      "updatedAt": "2026-12-19T06:54:15.150Z"
     },
     {
       "id": "chat-import",
@@ -6686,37 +6727,6 @@
       "stars": 6,
       "publishedAt": "2026-12-09T16:04:42.465Z",
       "updatedAt": "2026-12-09T16:04:42.465Z"
-    },
-    {
-      "id": "claude-move",
-      "origin": "community",
-      "name": "dsh-claude-move",
-      "summary": "Four-source migration wizard: copy Claude Code, Codex, OpenCode and Hermes sessions, memories, skills, instructions a…",
-      "description": "Four-source migration wizard: copy Claude Code, Codex, OpenCode and Hermes sessions, memories, skills, instructions and slash commands into DeepSeek Harness as resumable sessions — copy-only, approval-gated, idempotent",
-      "author": {
-        "name": "perrylink",
-        "url": "https://www.npmjs.com/~perrylink"
-      },
-      "license": "Apache-2.0",
-      "tags": [
-        "migration",
-        "session-import",
-        "resume"
-      ],
-      "version": "0.4.29",
-      "package": "dsh-claude-move",
-      "entry": {
-        "id": "claude-move",
-        "name": "dsh-claude-move",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/PerryLink/dsh-claude-move#readme",
-      "repository": "https://github.com/PerryLink/dsh-claude-move",
-      "icon": "https://avatars.githubusercontent.com/PerryLink?size=96",
-      "stars": 6,
-      "publishedAt": "2026-12-19T01:07:54.723Z",
-      "updatedAt": "2026-12-19T01:07:54.723Z"
     },
     {
       "id": "vertex-argon",
@@ -7136,6 +7146,39 @@
       "stars": 5,
       "publishedAt": "2026-12-17T09:34:13.123Z",
       "updatedAt": "2026-12-17T09:34:13.123Z"
+    },
+    {
+      "id": "markdown-studio",
+      "origin": "community",
+      "name": "dsh-markdown-studio",
+      "summary": "Local-first Markdown writing and WeChat Official Account typesetting studio for DeepSeek Harness with 8 editorial the…",
+      "description": "Local-first Markdown writing and WeChat Official Account typesetting studio for DeepSeek Harness with 8 editorial themes, named custom CSS themes, one-click inline-styled HTML copy, MathJax/Mermaid, and custom SKILL.md writing skills with inline diff and ",
+      "author": {
+        "name": "huoyt",
+        "url": "https://www.npmjs.com/~huoyt"
+      },
+      "license": "MIT",
+      "tags": [
+        "markdown",
+        "markdown-studio",
+        "wechat",
+        "typesetting",
+        "editor"
+      ],
+      "version": "0.1.25",
+      "package": "dsh-markdown-studio",
+      "entry": {
+        "id": "markdown-studio",
+        "name": "dsh-markdown-studio",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/Geekhyt/dsh-markdown-studio#readme",
+      "repository": "https://github.com/Geekhyt/dsh-markdown-studio",
+      "icon": "https://avatars.githubusercontent.com/Geekhyt?size=96",
+      "stars": 5,
+      "publishedAt": "2026-12-05T08:39:59.259Z",
+      "updatedAt": "2026-12-05T08:39:59.259Z"
     },
     {
       "id": "meme",
@@ -7602,7 +7645,7 @@
         "session",
         "ui"
       ],
-      "version": "0.28.1",
+      "version": "0.29.0",
       "package": "dsh-rewind-plugin",
       "entry": {
         "id": "rewind-plugin",
@@ -7614,8 +7657,8 @@
       "repository": "https://github.com/SiriLee/dsh-rewind",
       "icon": "https://avatars.githubusercontent.com/SiriLee?size=96",
       "stars": 4,
-      "publishedAt": "2026-12-17T05:25:41.463Z",
-      "updatedAt": "2026-12-17T05:25:41.463Z"
+      "publishedAt": "2026-12-19T09:15:44.143Z",
+      "updatedAt": "2026-12-19T09:15:44.143Z"
     },
     {
       "id": "tower",
@@ -7760,7 +7803,7 @@
         "mobile",
         "remote"
       ],
-      "version": "3.4.2",
+      "version": "3.4.3",
       "package": "@marktrue/dsh-mobile-remote",
       "entry": {
         "id": "mobile-remote",
@@ -7772,8 +7815,8 @@
       "repository": "https://github.com/marktrue-ahu/dsh-mobile-remote",
       "icon": "https://avatars.githubusercontent.com/marktrue-ahu?size=96",
       "stars": 3,
-      "publishedAt": "2026-12-15T23:38:51.502Z",
-      "updatedAt": "2026-12-15T23:38:51.502Z"
+      "publishedAt": "2026-12-19T03:46:54.895Z",
+      "updatedAt": "2026-12-19T03:46:54.895Z"
     },
     {
       "id": "modelgo-provider",
@@ -7967,6 +8010,39 @@
       "stars": 3,
       "publishedAt": "2026-12-13T05:59:49.870Z",
       "updatedAt": "2026-12-13T05:59:49.870Z"
+    },
+    {
+      "id": "bnnqqbot",
+      "origin": "community",
+      "name": "dsh-bnnqqbot",
+      "summary": "bnnqqbot — 以官方 dsh-qqbot 为地基的 QQ 机器人框架（模块化 + 记忆 + 玩法 + 面板）",
+      "description": "bnnqqbot — 以官方 dsh-qqbot 为地基的 QQ 机器人框架（模块化 + 记忆 + 玩法 + 面板）",
+      "author": {
+        "name": "bnnforce",
+        "url": "https://www.npmjs.com/~bnnforce"
+      },
+      "license": "MIT",
+      "tags": [
+        "qqbot",
+        "qq",
+        "tencent-connect",
+        "im",
+        "bnnqqbot"
+      ],
+      "version": "3.7.16",
+      "package": "dsh-bnnqqbot",
+      "entry": {
+        "id": "bnnqqbot",
+        "name": "dsh-bnnqqbot",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/Bnnforce/bnnqqbot#readme",
+      "repository": "https://github.com/Bnnforce/bnnqqbot",
+      "icon": "https://avatars.githubusercontent.com/Bnnforce?size=96",
+      "stars": 3,
+      "publishedAt": "2026-12-19T11:14:46.306Z",
+      "updatedAt": "2026-12-19T11:14:46.306Z"
     },
     {
       "id": "client-ui-skin-tianlight",
@@ -8356,39 +8432,6 @@
       "stars": 3,
       "publishedAt": "2026-12-13T07:08:18.091Z",
       "updatedAt": "2026-12-13T07:08:18.091Z"
-    },
-    {
-      "id": "remote-vs",
-      "origin": "community",
-      "name": "dsh-remote-vs",
-      "summary": "VSCode-style remote development for DSH: SSH host manager (key/password), helper deploy pipeline with version check, …",
-      "description": "VSCode-style remote development for DSH: SSH host manager (key/password), helper deploy pipeline with version check, remote file explorer + editor + terminal in dsh-better-sidebar.",
-      "author": {
-        "name": "xiray",
-        "url": "https://www.npmjs.com/~xiray"
-      },
-      "license": "MIT",
-      "tags": [
-        "ssh",
-        "sftp",
-        "remote-development",
-        "remote-editor",
-        "terminal"
-      ],
-      "version": "0.43.1",
-      "package": "dsh-remote-vs",
-      "entry": {
-        "id": "remote-vs",
-        "name": "dsh-remote-vs",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/xiray-xia/dsh-remote-vs#readme",
-      "repository": "https://github.com/xiray-xia/dsh-remote-vs",
-      "icon": "https://avatars.githubusercontent.com/xiray-xia?size=96",
-      "stars": 3,
-      "publishedAt": "2026-12-18T10:26:43.371Z",
-      "updatedAt": "2026-12-18T10:26:43.371Z"
     },
     {
       "id": "select-quote",
@@ -8915,7 +8958,7 @@
         "agy",
         "gemini"
       ],
-      "version": "0.6.180",
+      "version": "0.6.181",
       "package": "dsh-agy-link",
       "entry": {
         "id": "agy-link",
@@ -8927,8 +8970,8 @@
       "repository": "https://github.com/amlyczz/dsh-agy-link",
       "icon": "https://avatars.githubusercontent.com/amlyczz?size=96",
       "stars": 2,
-      "publishedAt": "2026-12-18T22:00:47.131Z",
-      "updatedAt": "2026-12-18T22:00:47.131Z"
+      "publishedAt": "2026-12-19T04:22:30.944Z",
+      "updatedAt": "2026-12-19T04:22:30.944Z"
     },
     {
       "id": "ai-for-memory",
@@ -9138,7 +9181,7 @@
         "gemini",
         "model-provider"
       ],
-      "version": "2.4.0",
+      "version": "2.4.2",
       "package": "dsh-bundle-antigravity-acp",
       "entry": {
         "id": "bundle-antigravity-acp",
@@ -9150,8 +9193,8 @@
       "repository": "https://github.com/AlaIchhe/dsh-antigravity-acp",
       "icon": "https://avatars.githubusercontent.com/AlaIchhe?size=96",
       "stars": 2,
-      "publishedAt": "2026-12-18T07:19:20.577Z",
-      "updatedAt": "2026-12-18T07:19:20.577Z"
+      "publishedAt": "2026-12-19T11:01:27.767Z",
+      "updatedAt": "2026-12-19T11:01:27.767Z"
     },
     {
       "id": "canvas-tsx-sidebar",
@@ -9282,39 +9325,6 @@
       "stars": 2,
       "publishedAt": "2026-12-12T10:20:01.532Z",
       "updatedAt": "2026-12-12T10:20:01.532Z"
-    },
-    {
-      "id": "codex-port",
-      "origin": "community",
-      "name": "dsh-codex-port",
-      "summary": "DeepSeek Harness Codex 技能移植插件：离线预览导入、保留调用策略与许可、检测同名冲突",
-      "description": "DeepSeek Harness Codex 技能移植插件：离线预览导入、保留调用策略与许可、检测同名冲突。欢迎提交 issues 和 PR。",
-      "author": {
-        "name": "stardustlc",
-        "url": "https://www.npmjs.com/~stardustlc"
-      },
-      "license": "MIT",
-      "tags": [
-        "skills",
-        "migration",
-        "ai-agent",
-        "agent-skills",
-        "----"
-      ],
-      "version": "0.4.26",
-      "package": "dsh-codex-port",
-      "entry": {
-        "id": "codex-port",
-        "name": "dsh-codex-port",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/STARDUSTLC666/dsh-codex-port#readme",
-      "repository": "https://github.com/STARDUSTLC666/dsh-codex-port",
-      "icon": "https://avatars.githubusercontent.com/STARDUSTLC666?size=96",
-      "stars": 2,
-      "publishedAt": "2026-12-12T10:19:44.685Z",
-      "updatedAt": "2026-12-12T10:19:44.685Z"
     },
     {
       "id": "config-manager",
@@ -9732,6 +9742,36 @@
       "updatedAt": "2026-12-16T16:57:15.779Z"
     },
     {
+      "id": "llm-gateway-compat",
+      "origin": "community",
+      "name": "dsh-llm-gateway-compat",
+      "summary": "OpenAI-compatible gateway adapter and dialect fixes for DeepSeek Harness",
+      "description": "OpenAI-compatible gateway adapter and dialect fixes for DeepSeek Harness",
+      "author": {
+        "name": "alfredxia",
+        "url": "https://www.npmjs.com/~alfredxia"
+      },
+      "license": "MIT",
+      "tags": [
+        "llm",
+        "openai-compatible"
+      ],
+      "version": "0.6.0",
+      "package": "dsh-llm-gateway-compat",
+      "entry": {
+        "id": "llm-gateway-compat",
+        "name": "dsh-llm-gateway-compat",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/snowshadow/dsh-llm-gateway-compat#readme",
+      "repository": "https://github.com/snowshadow/dsh-llm-gateway-compat",
+      "icon": "https://avatars.githubusercontent.com/snowshadow?size=96",
+      "stars": 2,
+      "publishedAt": "2026-12-02T07:35:21.992Z",
+      "updatedAt": "2026-12-02T07:35:21.992Z"
+    },
+    {
       "id": "lsp-actions",
       "origin": "community",
       "name": "dsh-lsp-actions",
@@ -9848,7 +9888,7 @@
         "model-provider",
         "llm-gateway"
       ],
-      "version": "0.39.7",
+      "version": "0.39.8",
       "package": "dsh-model",
       "entry": {
         "id": "model",
@@ -9860,41 +9900,8 @@
       "repository": "https://github.com/AIcivilization/dsh-model",
       "icon": "https://avatars.githubusercontent.com/AIcivilization?size=96",
       "stars": 2,
-      "publishedAt": "2026-12-17T16:28:20.959Z",
-      "updatedAt": "2026-12-17T16:28:20.959Z"
-    },
-    {
-      "id": "paper-workbench",
-      "origin": "community",
-      "name": "dsh-paper-workbench",
-      "summary": "零依赖 DSH 科研论文工作台：常驻毫秒级 PDF 双语对照、1–100 并发持久翻译、120k 深度精讲、规则+AI 自动分类、全局暗黑主题、可配置提示词、多源学术/知网检索、双语 PDF 与 Obsidian 同步",
-      "description": "零依赖 DSH 科研论文工作台：常驻毫秒级 PDF 双语对照、1–100 并发持久翻译、120k 深度精讲、规则+AI 自动分类、全局暗黑主题、可配置提示词、多源学术/知网检索、双语 PDF 与 Obsidian 同步。",
-      "author": {
-        "name": "qianxi-00",
-        "url": "https://www.npmjs.com/~qianxi-00"
-      },
-      "license": "MIT",
-      "tags": [
-        "paper",
-        "pdf-reader",
-        "arxiv",
-        "obsidian",
-        "translation"
-      ],
-      "version": "2.2.1",
-      "package": "dsh-paper-workbench",
-      "entry": {
-        "id": "paper-workbench",
-        "name": "dsh-paper-workbench",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/qianxi-00/dsh-paper-workbench#readme",
-      "repository": "https://github.com/qianxi-00/dsh-paper-workbench",
-      "icon": "https://avatars.githubusercontent.com/qianxi-00?size=96",
-      "stars": 2,
-      "publishedAt": "2026-12-15T02:13:39.301Z",
-      "updatedAt": "2026-12-15T02:13:39.301Z"
+      "publishedAt": "2026-12-19T10:59:34.014Z",
+      "updatedAt": "2026-12-19T10:59:34.014Z"
     },
     {
       "id": "permission-rules",
@@ -9928,39 +9935,6 @@
       "stars": 2,
       "publishedAt": "2026-12-19T03:26:32.577Z",
       "updatedAt": "2026-12-19T03:26:32.577Z"
-    },
-    {
-      "id": "plotfig",
-      "origin": "community",
-      "name": "dsh-plotfig",
-      "summary": "PlotFig for DeepSeek Harness: create scientific figures with Seedream, GPT Image and Nano Banana through AI4Scholar, …",
-      "description": "PlotFig for DeepSeek Harness: create scientific figures with Seedream, GPT Image and Nano Banana through AI4Scholar, edit images and OCR text, split layers, and export PNG/SVG/PDF/PSD.",
-      "author": {
-        "name": "literaf",
-        "url": "https://www.npmjs.com/~literaf"
-      },
-      "license": "AGPL-3.0-only",
-      "tags": [
-        "seedream",
-        "ai4scholar",
-        "image-generation",
-        "canvas",
-        "scientific-illustration"
-      ],
-      "version": "0.7.11",
-      "package": "dsh-plotfig",
-      "entry": {
-        "id": "plotfig",
-        "name": "dsh-plotfig",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://ai4scholar.net/integrations/dsh-plotfig?src=dsh_plotfig",
-      "repository": "https://github.com/literaf/dsh-plotfig",
-      "icon": "https://avatars.githubusercontent.com/literaf?size=96",
-      "stars": 2,
-      "publishedAt": "2026-12-15T15:26:13.435Z",
-      "updatedAt": "2026-12-15T15:26:13.435Z"
     },
     {
       "id": "wsl-env",
@@ -10271,7 +10245,7 @@
         "timeline",
         "narrative"
       ],
-      "version": "0.13.135",
+      "version": "0.13.136",
       "package": "dsh-spirit",
       "entry": {
         "id": "spirit",
@@ -10283,8 +10257,8 @@
       "repository": "https://github.com/drscrewdriver/dsh-spirit",
       "icon": "https://avatars.githubusercontent.com/drscrewdriver?size=96",
       "stars": 2,
-      "publishedAt": "2026-12-15T03:03:14.471Z",
-      "updatedAt": "2026-12-15T03:03:14.471Z"
+      "publishedAt": "2026-12-19T09:49:20.683Z",
+      "updatedAt": "2026-12-19T09:49:20.683Z"
     },
     {
       "id": "sql",
@@ -10433,7 +10407,7 @@
         "phone",
         "pwa"
       ],
-      "version": "3.1.3",
+      "version": "3.1.4",
       "package": "dsh-zen-remote",
       "entry": {
         "id": "zen-remote",
@@ -10445,8 +10419,8 @@
       "repository": "https://github.com/KyoMio/dsh-zen-remote",
       "icon": "https://avatars.githubusercontent.com/KyoMio?size=96",
       "stars": 2,
-      "publishedAt": "2026-12-17T02:43:14.554Z",
-      "updatedAt": "2026-12-17T02:43:14.554Z"
+      "publishedAt": "2026-12-19T09:34:53.728Z",
+      "updatedAt": "2026-12-19T09:34:53.728Z"
     },
     {
       "id": "opencode-dev-framework",
@@ -10499,7 +10473,7 @@
         "long-term-memory",
         "cross-session-memory"
       ],
-      "version": "3.4.2",
+      "version": "3.5.0",
       "package": "sage-mem",
       "entry": {
         "id": "sage-mem",
@@ -10511,8 +10485,8 @@
       "repository": "https://github.com/gezi-wen/sage-mem",
       "icon": "https://avatars.githubusercontent.com/gezi-wen?size=96",
       "stars": 2,
-      "publishedAt": "2026-12-18T18:01:47.846Z",
-      "updatedAt": "2026-12-18T18:01:47.846Z"
+      "publishedAt": "2026-12-19T08:20:49.289Z",
+      "updatedAt": "2026-12-19T08:20:49.289Z"
     },
     {
       "id": "websearch",
@@ -10720,7 +10694,7 @@
         "openai",
         "provider"
       ],
-      "version": "1.54.0",
+      "version": "1.55.0",
       "package": "@eddyskywalker/dsh-chatgpt-subscription",
       "entry": {
         "id": "chatgpt-subscription",
@@ -10732,8 +10706,8 @@
       "repository": "https://github.com/Aa728848/dsh-chatgpt-subscription",
       "icon": "https://avatars.githubusercontent.com/Aa728848?size=96",
       "stars": 1,
-      "publishedAt": "2026-12-19T03:23:21.014Z",
-      "updatedAt": "2026-12-19T03:23:21.014Z"
+      "publishedAt": "2026-12-19T08:47:05.357Z",
+      "updatedAt": "2026-12-19T08:47:05.357Z"
     },
     {
       "id": "memory",
@@ -11828,39 +11802,6 @@
       "updatedAt": "2026-12-18T10:41:22.938Z"
     },
     {
-      "id": "checkpoint-rewind",
-      "origin": "community",
-      "name": "dsh-checkpoint-rewind",
-      "summary": "Unified DSH checkpoints: session + workspace + config three-state snapshots with one-shot rollback — /checkpoint and …",
-      "description": "Unified DSH checkpoints: session + workspace + config three-state snapshots with one-shot rollback — /checkpoint and /rewind commands, a checkpoint tool, automatic interval snapshots, a Settings page timeline with pairwise diffs, and seed-replay session r",
-      "author": {
-        "name": "perrylink",
-        "url": "https://www.npmjs.com/~perrylink"
-      },
-      "license": "Apache-2.0",
-      "tags": [
-        "rewind",
-        "checkpoint",
-        "snapshot",
-        "session-replay",
-        "session-fork"
-      ],
-      "version": "0.6.47",
-      "package": "dsh-checkpoint-rewind",
-      "entry": {
-        "id": "checkpoint-rewind",
-        "name": "dsh-checkpoint-rewind",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/PerryLink/dsh-checkpoint-rewind#readme",
-      "repository": "https://github.com/PerryLink/dsh-checkpoint-rewind",
-      "icon": "https://avatars.githubusercontent.com/PerryLink?size=96",
-      "stars": 1,
-      "publishedAt": "2026-12-19T01:06:05.695Z",
-      "updatedAt": "2026-12-19T01:06:05.695Z"
-    },
-    {
       "id": "cite",
       "origin": "community",
       "name": "dsh-cite",
@@ -12418,7 +12359,7 @@
         "agent-memory",
         "coding-agent"
       ],
-      "version": "0.75.0",
+      "version": "0.76.0",
       "package": "dsh-macro-memory",
       "entry": {
         "id": "macro-memory",
@@ -12430,8 +12371,8 @@
       "repository": "https://github.com/hanhan9999999999999999999/dsh-macro-memory",
       "icon": "https://avatars.githubusercontent.com/hanhan9999999999999999999?size=96",
       "stars": 1,
-      "publishedAt": "2026-12-18T11:44:46.919Z",
-      "updatedAt": "2026-12-18T11:44:46.919Z"
+      "publishedAt": "2026-12-19T06:19:05.770Z",
+      "updatedAt": "2026-12-19T06:19:05.770Z"
     },
     {
       "id": "manage-session",
@@ -12481,7 +12422,7 @@
         "catalog",
         "registry"
       ],
-      "version": "2026.1218.116",
+      "version": "2026.1219.117",
       "package": "dsh-mobile-plugin-catalog",
       "entry": {
         "id": "mobile-plugin-catalog",
@@ -12493,8 +12434,8 @@
       "repository": "https://github.com/WSK-build/awesome-dsh-mobile-plugins",
       "icon": "https://avatars.githubusercontent.com/WSK-build?size=96",
       "stars": 1,
-      "publishedAt": "2026-12-18T08:36:01.385Z",
-      "updatedAt": "2026-12-18T08:36:01.385Z"
+      "publishedAt": "2026-12-19T08:17:59.965Z",
+      "updatedAt": "2026-12-19T08:17:59.965Z"
     },
     {
       "id": "notify-me",
@@ -12677,7 +12618,7 @@
         "denylist",
         "sandbox"
       ],
-      "version": "5.10.84",
+      "version": "5.10.85",
       "package": "dsh-perm-gate",
       "entry": {
         "id": "perm-gate",
@@ -12689,8 +12630,8 @@
       "repository": "https://github.com/drscrewdriver/dsh-perm-gate",
       "icon": "https://avatars.githubusercontent.com/drscrewdriver?size=96",
       "stars": 1,
-      "publishedAt": "2026-12-16T18:29:01.016Z",
-      "updatedAt": "2026-12-16T18:29:01.016Z"
+      "publishedAt": "2026-12-19T06:19:38.794Z",
+      "updatedAt": "2026-12-19T06:19:38.794Z"
     },
     {
       "id": "core",
@@ -12827,7 +12768,7 @@
         "agent-memory",
         "cordis-plugin"
       ],
-      "version": "0.36.0",
+      "version": "0.36.6",
       "package": "dsh-prime-memory",
       "entry": {
         "id": "prime-memory",
@@ -12839,8 +12780,8 @@
       "repository": "https://github.com/drscrewdriver/dsh-prime-memory",
       "icon": "https://avatars.githubusercontent.com/drscrewdriver?size=96",
       "stars": 1,
-      "publishedAt": "2026-12-18T17:41:38.848Z",
-      "updatedAt": "2026-12-18T17:41:38.848Z"
+      "publishedAt": "2026-12-19T08:18:26.872Z",
+      "updatedAt": "2026-12-19T08:18:26.872Z"
     },
     {
       "id": "procedures",
@@ -13485,6 +13426,39 @@
       "updatedAt": "2026-12-18T03:46:52.114Z"
     },
     {
+      "id": "workbench-danmaku",
+      "origin": "community",
+      "name": "dsh-workbench-danmaku",
+      "summary": "个人工作台弹幕插件：把自建弹幕轮播在整个 DSH 界面，并可叠加到整个桌面",
+      "description": "个人工作台弹幕插件：把自建弹幕轮播在整个 DSH 界面，并可叠加到整个桌面",
+      "author": {
+        "name": "yangyuqi_261024",
+        "url": "https://www.npmjs.com/~yangyuqi_261024"
+      },
+      "license": "MIT",
+      "tags": [
+        "danmaku",
+        "overlay",
+        "desktop",
+        "electron",
+        "fun"
+      ],
+      "version": "0.5.3",
+      "package": "dsh-workbench-danmaku",
+      "entry": {
+        "id": "workbench-danmaku",
+        "name": "dsh-workbench-danmaku",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/ityyq777/dsh-workbench#readme",
+      "repository": "https://github.com/ityyq777/dsh-workbench",
+      "icon": "https://avatars.githubusercontent.com/ityyq777?size=96",
+      "stars": 1,
+      "publishedAt": "2026-12-19T08:48:12.860Z",
+      "updatedAt": "2026-12-19T08:48:12.860Z"
+    },
+    {
       "id": "workbench-host",
       "origin": "community",
       "name": "dsh-workbench-host",
@@ -13918,7 +13892,7 @@
         "cursor",
         "macro"
       ],
-      "version": "0.75.0",
+      "version": "0.76.0",
       "package": "macro-memory",
       "entry": {
         "id": "macro-memory",
@@ -13930,8 +13904,8 @@
       "repository": "https://github.com/hanhan9999999999999999999/dsh-macro-memory",
       "icon": "https://avatars.githubusercontent.com/hanhan9999999999999999999?size=96",
       "stars": 1,
-      "publishedAt": "2026-12-18T11:44:48.396Z",
-      "updatedAt": "2026-12-18T11:44:48.396Z"
+      "publishedAt": "2026-12-19T06:19:08.758Z",
+      "updatedAt": "2026-12-19T06:19:08.758Z"
     },
     {
       "id": "realheart",
@@ -14015,7 +13989,7 @@
         "agent-memory",
         "cross-session-memory"
       ],
-      "version": "0.4.24",
+      "version": "0.4.25",
       "package": "stratagate-dsh",
       "entry": {
         "id": "stratagate-dsh",
@@ -14027,8 +14001,8 @@
       "repository": "https://github.com/diqierjia/StrataGate-AgentMemory",
       "icon": "https://avatars.githubusercontent.com/diqierjia?size=96",
       "stars": 1,
-      "publishedAt": "2026-12-18T15:21:55.457Z",
-      "updatedAt": "2026-12-18T15:21:55.457Z"
+      "publishedAt": "2026-12-19T03:56:20.751Z",
+      "updatedAt": "2026-12-19T03:56:20.751Z"
     },
     {
       "id": "message-ops",
@@ -14438,6 +14412,39 @@
       "updatedAt": "2026-12-16T10:34:25.599Z"
     },
     {
+      "id": "provider-aliyun",
+      "origin": "community",
+      "name": "@doitian/dsh-provider-aliyun",
+      "summary": "Aliyun DashScope (Bailian) model provider for DeepSeek Harness: registers an `aliyun` route whose model list comes fr…",
+      "description": "Aliyun DashScope (Bailian) model provider for DeepSeek Harness: registers an `aliyun` route whose model list comes from the configured endpoint itself, with a shipped fallback catalog for capacities and offline use.",
+      "author": {
+        "name": "doitian",
+        "url": "https://www.npmjs.com/~doitian"
+      },
+      "license": "MIT",
+      "tags": [
+        "aliyun",
+        "aliyuncs",
+        "dashscope",
+        "bailian",
+        "qwen"
+      ],
+      "version": "0.6.0",
+      "package": "@doitian/dsh-provider-aliyun",
+      "entry": {
+        "id": "provider-aliyun",
+        "name": "@doitian/dsh-provider-aliyun",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/doitian/dsh-provider-aliyun#readme",
+      "repository": "https://github.com/doitian/dsh-provider-aliyun",
+      "icon": "https://avatars.githubusercontent.com/doitian?size=96",
+      "stars": 0,
+      "publishedAt": "2026-12-04T15:14:00.867Z",
+      "updatedAt": "2026-12-04T15:14:00.867Z"
+    },
+    {
       "id": "deepseek-usage",
       "origin": "community",
       "name": "@dougen/dsh-deepseek-usage",
@@ -14503,6 +14510,36 @@
       "updatedAt": "2026-09-27T12:15:37.245Z"
     },
     {
+      "id": "all",
+      "origin": "community",
+      "name": "@dsh-ai-providers/all",
+      "summary": "Complete Firefox2100-maintained AI provider bundle for DeepSeek Harness.",
+      "description": "Complete Firefox2100-maintained AI provider bundle for DeepSeek Harness.",
+      "author": {
+        "name": "firefox2100",
+        "url": "https://www.npmjs.com/~firefox2100"
+      },
+      "license": "GPL-3.0-only",
+      "tags": [
+        "ai-provider",
+        "plugin-bundle"
+      ],
+      "version": "0.10.0",
+      "package": "@dsh-ai-providers/all",
+      "entry": {
+        "id": "all",
+        "name": "@dsh-ai-providers/all",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://firefox2100.github.io/dsh-ai-providers/docs/intro",
+      "repository": "https://github.com/Firefox2100/dsh-ai-providers",
+      "icon": "https://avatars.githubusercontent.com/Firefox2100?size=96",
+      "stars": 0,
+      "publishedAt": "2026-12-14T13:29:02.175Z",
+      "updatedAt": "2026-12-14T13:29:02.175Z"
+    },
+    {
       "id": "@dsh-ai-providers-core",
       "origin": "community",
       "name": "@dsh-ai-providers/core",
@@ -14530,6 +14567,37 @@
       "stars": 0,
       "publishedAt": "2026-12-14T12:19:23.597Z",
       "updatedAt": "2026-12-14T12:19:23.597Z"
+    },
+    {
+      "id": "dashscope",
+      "origin": "community",
+      "name": "@dsh-ai-providers/dashscope",
+      "summary": "Native Alibaba Cloud DashScope provider for Qwen language models, embeddings, reranking, speech and image generation.",
+      "description": "Native Alibaba Cloud DashScope provider for Qwen language models, embeddings, reranking, speech and image generation.",
+      "author": {
+        "name": "firefox2100",
+        "url": "https://www.npmjs.com/~firefox2100"
+      },
+      "license": "GPL-3.0-only",
+      "tags": [
+        "dashscope",
+        "qwen",
+        "ai-provider"
+      ],
+      "version": "0.10.0",
+      "package": "@dsh-ai-providers/dashscope",
+      "entry": {
+        "id": "dashscope",
+        "name": "@dsh-ai-providers/dashscope",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://firefox2100.github.io/dsh-ai-providers/docs/official-providers/dashscope",
+      "repository": "https://github.com/Firefox2100/dsh-ai-providers",
+      "icon": "https://avatars.githubusercontent.com/Firefox2100?size=96",
+      "stars": 0,
+      "publishedAt": "2026-12-14T12:23:46.891Z",
+      "updatedAt": "2026-12-14T12:23:46.891Z"
     },
     {
       "id": "openai-compatible",
@@ -14752,38 +14820,6 @@
       "stars": 0,
       "publishedAt": "2026-12-17T17:06:11.429Z",
       "updatedAt": "2026-12-17T17:06:11.429Z"
-    },
-    {
-      "id": "gitea",
-      "origin": "community",
-      "name": "@goodandready/dsh-gitea",
-      "summary": "Enterprise Gitea & Forgejo integration for DeepSeek Harness: 12 resource facades (99 actions), 136 compatibility alia…",
-      "description": "Enterprise Gitea & Forgejo integration for DeepSeek Harness: 12 resource facades (99 actions), 136 compatibility aliases, and a real-time Git status chip in chat.",
-      "author": {
-        "name": "goodandready",
-        "url": "https://www.npmjs.com/~goodandready"
-      },
-      "license": "MIT",
-      "tags": [
-        "gitea",
-        "forgejo",
-        "git",
-        "worktrees"
-      ],
-      "version": "0.7.62",
-      "package": "@goodandready/dsh-gitea",
-      "entry": {
-        "id": "gitea",
-        "name": "@goodandready/dsh-gitea",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/GooDAnDReaDY/dsh-gitea#readme",
-      "repository": "https://github.com/GooDAnDReaDY/dsh-gitea",
-      "icon": "https://avatars.githubusercontent.com/GooDAnDReaDY?size=96",
-      "stars": 0,
-      "publishedAt": "2026-12-17T13:56:12.564Z",
-      "updatedAt": "2026-12-17T13:56:12.564Z"
     },
     {
       "id": "@goodandready-dsh-image-gen",
@@ -15408,7 +15444,7 @@
         "bridge",
         "streaming"
       ],
-      "version": "0.7.0",
+      "version": "0.7.1",
       "package": "@mcviseron/dsh-qq-bridge",
       "entry": {
         "id": "qq-bridge",
@@ -15420,8 +15456,8 @@
       "repository": "https://github.com/MCviseron/dsh-qqbot-bridge",
       "icon": "https://avatars.githubusercontent.com/MCviseron?size=96",
       "stars": 0,
-      "publishedAt": "2026-12-18T19:41:19.931Z",
-      "updatedAt": "2026-12-18T19:41:19.931Z"
+      "publishedAt": "2026-12-19T04:22:43.787Z",
+      "updatedAt": "2026-12-19T04:22:43.787Z"
     },
     {
       "id": "memos-local-plugin",
@@ -15441,7 +15477,7 @@
         "skill-crystallization",
         "openclaw"
       ],
-      "version": "2.0.21",
+      "version": "2.0.22",
       "package": "@memtensor/memos-local-plugin",
       "entry": {
         "id": "memos-local-plugin",
@@ -15453,8 +15489,8 @@
       "repository": "",
       "icon": null,
       "stars": 0,
-      "publishedAt": "2026-10-29T09:14:19.839Z",
-      "updatedAt": "2026-10-29T09:14:19.839Z"
+      "publishedAt": "2026-12-19T06:30:15.684Z",
+      "updatedAt": "2026-12-19T06:30:15.684Z"
     },
     {
       "id": "cli",
@@ -15603,7 +15639,7 @@
         "productivity",
         "sidebar"
       ],
-      "version": "0.32.0",
+      "version": "0.34.0",
       "package": "@polunzh/dsh-todo",
       "entry": {
         "id": "todo",
@@ -15615,8 +15651,8 @@
       "repository": "https://github.com/polunzh/dsh-todo",
       "icon": "https://avatars.githubusercontent.com/polunzh?size=96",
       "stars": 0,
-      "publishedAt": "2026-12-18T11:27:04.655Z",
-      "updatedAt": "2026-12-18T11:27:04.655Z"
+      "publishedAt": "2026-12-19T10:30:17.509Z",
+      "updatedAt": "2026-12-19T10:30:17.509Z"
     },
     {
       "id": "dota2ai",
@@ -15680,6 +15716,36 @@
       "stars": 0,
       "publishedAt": "2026-12-14T08:40:02.938Z",
       "updatedAt": "2026-12-14T08:40:02.938Z"
+    },
+    {
+      "id": "center",
+      "origin": "community",
+      "name": "@ququ-jiaxk/dsh-plugin-center",
+      "summary": "小趣插件中心：浏览、安装、更新和发布远端插件中心的插件",
+      "description": "小趣插件中心：浏览、安装、更新和发布远端插件中心的插件",
+      "author": {
+        "name": "ququ-jiaxk",
+        "url": "https://www.npmjs.com/~ququ-jiaxk"
+      },
+      "license": "unknown",
+      "tags": [
+        "plugin-center",
+        "bundle"
+      ],
+      "version": "0.1.65",
+      "package": "@ququ-jiaxk/dsh-plugin-center",
+      "entry": {
+        "id": "center",
+        "name": "@ququ-jiaxk/dsh-plugin-center",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://www.npmjs.com/package/@ququ-jiaxk/dsh-plugin-center",
+      "repository": "",
+      "icon": null,
+      "stars": 0,
+      "publishedAt": "2026-12-12T10:55:54.340Z",
+      "updatedAt": "2026-12-12T10:55:54.340Z"
     },
     {
       "id": "team-hub",
@@ -15806,6 +15872,39 @@
       "stars": 0,
       "publishedAt": "2026-12-07T10:40:18.623Z",
       "updatedAt": "2026-12-07T10:40:18.623Z"
+    },
+    {
+      "id": "@skillre-dsh-plugin-agnes-studio",
+      "origin": "community",
+      "name": "@skillre/dsh-plugin-agnes-studio",
+      "summary": "多媒体工作室：可配置多家图像/视频供应商（Agnes、火山方舟、阿里百炼、OpenAI、可灵）的 DSH 插件；侧栏调参生成，会话内 media_image / media_video 工具，供应商配置可由 Agent 对话完成",
+      "description": "多媒体工作室：可配置多家图像/视频供应商（Agnes、火山方舟、阿里百炼、OpenAI、可灵）的 DSH 插件；侧栏调参生成，会话内 media_image / media_video 工具，供应商配置可由 Agent 对话完成",
+      "author": {
+        "name": "skillre",
+        "url": "https://www.npmjs.com/~skillre"
+      },
+      "license": "MIT",
+      "tags": [
+        "agnes",
+        "media-studio",
+        "provider",
+        "image-generation",
+        "video-generation"
+      ],
+      "version": "0.10.0",
+      "package": "@skillre/dsh-plugin-agnes-studio",
+      "entry": {
+        "id": "@skillre-dsh-plugin-agnes-studio",
+        "name": "@skillre/dsh-plugin-agnes-studio",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/skillre/dsh-plugin-agnes-studio#readme",
+      "repository": "https://github.com/skillre/dsh-plugin-agnes-studio",
+      "icon": "https://avatars.githubusercontent.com/skillre?size=96",
+      "stars": 0,
+      "publishedAt": "2026-12-08T13:45:13.387Z",
+      "updatedAt": "2026-12-08T13:45:13.387Z"
     },
     {
       "id": "card-board",
@@ -15952,7 +16051,7 @@
         "task-ledger",
         "wenyuan"
       ],
-      "version": "0.4.195",
+      "version": "0.4.196",
       "package": "@suifei/dsh-ai-team",
       "entry": {
         "id": "ai-team",
@@ -15964,8 +16063,8 @@
       "repository": "https://github.com/suifei/dsh-ai-team",
       "icon": "https://avatars.githubusercontent.com/suifei?size=96",
       "stars": 0,
-      "publishedAt": "2026-12-18T03:13:04.491Z",
-      "updatedAt": "2026-12-18T03:13:04.491Z"
+      "publishedAt": "2026-12-19T08:27:36.809Z",
+      "updatedAt": "2026-12-19T08:27:36.809Z"
     },
     {
       "id": "utils",
@@ -16170,7 +16269,7 @@
       "tags": [
         "kimi-code"
       ],
-      "version": "0.4.104",
+      "version": "0.4.107",
       "package": "dsh-agent-connect",
       "entry": {
         "id": "agent-connect",
@@ -16182,8 +16281,8 @@
       "repository": "https://github.com/slax-lab/agento",
       "icon": "https://avatars.githubusercontent.com/slax-lab?size=96",
       "stars": 0,
-      "publishedAt": "2026-12-18T17:05:11.121Z",
-      "updatedAt": "2026-12-18T17:05:11.121Z"
+      "publishedAt": "2026-12-19T09:15:54.078Z",
+      "updatedAt": "2026-12-19T09:15:54.078Z"
     },
     {
       "id": "agent-control-center",
@@ -16298,7 +16397,7 @@
         "preset",
         "ai-companion"
       ],
-      "version": "1.32.7",
+      "version": "1.32.9",
       "package": "dsh-aiyayi",
       "entry": {
         "id": "aiyayi",
@@ -16310,8 +16409,8 @@
       "repository": "https://github.com/bayihy/dsh-aiyayi",
       "icon": "https://avatars.githubusercontent.com/bayihy?size=96",
       "stars": 0,
-      "publishedAt": "2026-12-19T00:48:50.771Z",
-      "updatedAt": "2026-12-19T00:48:50.771Z"
+      "publishedAt": "2026-12-19T10:41:56.165Z",
+      "updatedAt": "2026-12-19T10:41:56.165Z"
     },
     {
       "id": "arrowkey-nav",
@@ -16570,39 +16669,6 @@
       "updatedAt": "2026-12-18T21:50:35.788Z"
     },
     {
-      "id": "chubby-whale",
-      "origin": "community",
-      "name": "dsh-chubby-whale",
-      "summary": "DSH 网页版桌面宠物「肥鲸」——蓝发鲸鱼娘，固定在 harness 页面右下角：会眨眼、能拖拽、点击可聊天，支持语音对话、念诗说书、饭点提醒",
-      "description": "DSH 网页版桌面宠物「肥鲸」——蓝发鲸鱼娘，固定在 harness 页面右下角：会眨眼、能拖拽、点击可聊天，支持语音对话、念诗说书、饭点提醒。",
-      "author": {
-        "name": "adengou",
-        "url": "https://www.npmjs.com/~adengou"
-      },
-      "license": "MIT",
-      "tags": [
-        "chubby-whale",
-        "desktop-pet",
-        "companion",
-        "tts",
-        "voice"
-      ],
-      "version": "1.10.3",
-      "package": "dsh-chubby-whale",
-      "entry": {
-        "id": "chubby-whale",
-        "name": "dsh-chubby-whale",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://gitee.com/adengou/dsh-chubby-whale#readme",
-      "repository": "",
-      "icon": null,
-      "stars": 0,
-      "publishedAt": "2026-11-16T15:34:20.380Z",
-      "updatedAt": "2026-11-16T15:34:20.380Z"
-    },
-    {
       "id": "clash-subscription",
       "origin": "community",
       "name": "dsh-clash-subscription",
@@ -16667,6 +16733,38 @@
       "stars": 0,
       "publishedAt": "2026-12-19T00:50:03.519Z",
       "updatedAt": "2026-12-19T00:50:03.519Z"
+    },
+    {
+      "id": "code-complete",
+      "origin": "community",
+      "name": "dsh-code-complete",
+      "summary": "DSH code completion plugin (FIM, agent-autonomous; multi-channel: DeepSeek official FIM / DashScope qwen-coder-turbo …",
+      "description": "DSH code completion plugin (FIM, agent-autonomous; multi-channel: DeepSeek official FIM / DashScope qwen-coder-turbo / SiliconFlow; zero runtime deps)",
+      "author": {
+        "name": "china-nuannuan",
+        "url": "https://www.npmjs.com/~china-nuannuan"
+      },
+      "license": "MIT",
+      "tags": [
+        "code-completion",
+        "fim",
+        "fill-in-the-middle",
+        "llm"
+      ],
+      "version": "0.1.0",
+      "package": "dsh-code-complete",
+      "entry": {
+        "id": "code-complete",
+        "name": "dsh-code-complete",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/dearbld/dsh-code-complete#readme",
+      "repository": "https://github.com/dearbld/dsh-code-complete",
+      "icon": "https://avatars.githubusercontent.com/dearbld?size=96",
+      "stars": 0,
+      "publishedAt": "2026-09-21T17:02:09.725Z",
+      "updatedAt": "2026-09-21T17:02:09.725Z"
     },
     {
       "id": "cohub",
@@ -16748,7 +16846,7 @@
       "tags": [
         "sync"
       ],
-      "version": "0.4.98",
+      "version": "0.4.99",
       "package": "dsh-config-sync-plugin",
       "entry": {
         "id": "config-sync-plugin",
@@ -16760,8 +16858,41 @@
       "repository": "https://github.com/QcWyGm/dsh-config-sync-plugin",
       "icon": "https://avatars.githubusercontent.com/QcWyGm?size=96",
       "stars": 0,
-      "publishedAt": "2026-12-19T03:23:48.835Z",
-      "updatedAt": "2026-12-19T03:23:48.835Z"
+      "publishedAt": "2026-12-19T04:06:59.922Z",
+      "updatedAt": "2026-12-19T04:06:59.922Z"
+    },
+    {
+      "id": "conversation-sync",
+      "origin": "community",
+      "name": "dsh-conversation-sync",
+      "summary": "Import conversations into DSH from Claude Code, Codex CLI, WorkBuddy, TRAE, Antigravity, OpenCode, generic JSONL and …",
+      "description": "Import conversations into DSH from Claude Code, Codex CLI, WorkBuddy, TRAE, Antigravity, OpenCode, generic JSONL and DeepSeek exports — and keep them in sync both ways, over SSH too.",
+      "author": {
+        "name": "sheenisme",
+        "url": "https://www.npmjs.com/~sheenisme"
+      },
+      "license": "MIT",
+      "tags": [
+        "conversation-sync",
+        "session-import",
+        "session-export",
+        "ssh",
+        "remote"
+      ],
+      "version": "1.2.4",
+      "package": "dsh-conversation-sync",
+      "entry": {
+        "id": "conversation-sync",
+        "name": "dsh-conversation-sync",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/sheenisme/dsh-conversation-sync#readme",
+      "repository": "https://github.com/sheenisme/dsh-conversation-sync",
+      "icon": "https://avatars.githubusercontent.com/sheenisme?size=96",
+      "stars": 0,
+      "publishedAt": "2026-12-18T08:56:55.221Z",
+      "updatedAt": "2026-12-18T08:56:55.221Z"
     },
     {
       "id": "dafeiyu",
@@ -16792,6 +16923,36 @@
       "stars": 0,
       "publishedAt": "2026-10-29T07:28:23.108Z",
       "updatedAt": "2026-10-29T07:28:23.108Z"
+    },
+    {
+      "id": "deck-bridge",
+      "origin": "community",
+      "name": "dsh-deck-bridge",
+      "summary": "DSH Deck bundle: Deck settings, touch navigation, Android Use, and optional legacy phone control",
+      "description": "DSH Deck bundle: Deck settings, touch navigation, Android Use, and optional legacy phone control",
+      "author": {
+        "name": "zhangliang5327",
+        "url": "https://www.npmjs.com/~zhangliang5327"
+      },
+      "license": "Apache-2.0",
+      "tags": [
+        "deck",
+        "android"
+      ],
+      "version": "0.6.4",
+      "package": "dsh-deck-bridge",
+      "entry": {
+        "id": "deck-bridge",
+        "name": "dsh-deck-bridge",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/MeiXu6693/dsh-deck-bridge#readme",
+      "repository": "https://github.com/MeiXu6693/dsh-deck-bridge",
+      "icon": "https://avatars.githubusercontent.com/MeiXu6693?size=96",
+      "stars": 0,
+      "publishedAt": "2026-12-19T10:11:06.163Z",
+      "updatedAt": "2026-12-19T10:11:06.163Z"
     },
     {
       "id": "desktop-kit",
@@ -16825,39 +16986,6 @@
       "stars": 0,
       "publishedAt": "2026-12-14T19:50:14.801Z",
       "updatedAt": "2026-12-14T19:50:14.801Z"
-    },
-    {
-      "id": "dingtalk",
-      "origin": "community",
-      "name": "dsh-dingtalk",
-      "summary": "DeepSeek Harness 钉钉群通知插件：发送文本与 Markdown 消息，支持加签校验、凭证脱敏与配置自检",
-      "description": "DeepSeek Harness 钉钉群通知插件：发送文本与 Markdown 消息，支持加签校验、凭证脱敏与配置自检。欢迎提交 issues 和 PR。",
-      "author": {
-        "name": "stardustlc",
-        "url": "https://www.npmjs.com/~stardustlc"
-      },
-      "license": "MIT",
-      "tags": [
-        "dingtalk",
-        "dingtalk-robot",
-        "webhook",
-        "ai-agent",
-        "bot"
-      ],
-      "version": "0.4.11",
-      "package": "dsh-dingtalk",
-      "entry": {
-        "id": "dingtalk",
-        "name": "dsh-dingtalk",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/STARDUSTLC666/dsh-dingtalk#readme",
-      "repository": "https://github.com/STARDUSTLC666/dsh-dingtalk",
-      "icon": "https://avatars.githubusercontent.com/STARDUSTLC666?size=96",
-      "stars": 0,
-      "publishedAt": "2026-12-12T10:19:27.509Z",
-      "updatedAt": "2026-12-12T10:19:27.509Z"
     },
     {
       "id": "draw",
@@ -16987,39 +17115,6 @@
       "stars": 0,
       "publishedAt": "2026-12-12T16:26:46.089Z",
       "updatedAt": "2026-12-12T16:26:46.089Z"
-    },
-    {
-      "id": "files-workbench",
-      "origin": "community",
-      "name": "dsh-files-workbench",
-      "summary": "DSH right-sidebar “Workspace Files” workbench: one header icon opens a menu to pin the tree, switch between new-tab a…",
-      "description": "DSH right-sidebar “Workspace Files” workbench: one header icon opens a menu to pin the tree, switch between new-tab and in-place preview, show hidden files/folders, open preview switches, close right-sidebar tabs across sessions or the current pane, and o",
-      "author": {
-        "name": "laraveladmin.cn",
-        "url": "https://www.npmjs.com/~laraveladmin.cn"
-      },
-      "license": "MIT",
-      "tags": [
-        "file-tree",
-        "file-tree-view",
-        "native-preview",
-        "preview-tabs",
-        "workspace"
-      ],
-      "version": "0.32.0",
-      "package": "dsh-files-workbench",
-      "entry": {
-        "id": "files-workbench",
-        "name": "dsh-files-workbench",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/laraveladmin-cn/dsh-files-workbench#readme",
-      "repository": "https://github.com/laraveladmin-cn/dsh-files-workbench",
-      "icon": "https://avatars.githubusercontent.com/laraveladmin-cn?size=96",
-      "stars": 0,
-      "publishedAt": "2026-12-18T16:05:48.333Z",
-      "updatedAt": "2026-12-18T16:05:48.333Z"
     },
     {
       "id": "fireworks",
@@ -17629,69 +17724,6 @@
       "updatedAt": "2026-12-18T11:16:02.152Z"
     },
     {
-      "id": "lean-router",
-      "origin": "community",
-      "name": "dsh-lean-router",
-      "summary": "lean 省 token × 思考链路由 × code_run 工具遮蔽的 DSH cordis 插件（单 bundle：预设）",
-      "description": "lean 省 token × 思考链路由 × code_run 工具遮蔽的 DSH cordis 插件（单 bundle：预设）",
-      "author": {
-        "name": "lovebirdfaithful",
-        "url": "https://www.npmjs.com/~lovebirdfaithful"
-      },
-      "license": "MIT",
-      "tags": [
-        "agent-preset",
-        "lean",
-        "router",
-        "codemode"
-      ],
-      "version": "0.2.10",
-      "package": "dsh-lean-router",
-      "entry": {
-        "id": "lean-router",
-        "name": "dsh-lean-router",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/ShawnSun-Debug/dsh-lean-router#readme",
-      "repository": "https://github.com/ShawnSun-Debug/dsh-lean-router",
-      "icon": "https://avatars.githubusercontent.com/ShawnSun-Debug?size=96",
-      "stars": 0,
-      "publishedAt": "2026-11-30T22:16:38.693Z",
-      "updatedAt": "2026-11-30T22:16:38.693Z"
-    },
-    {
-      "id": "lmw-plugin",
-      "origin": "community",
-      "name": "dsh-lmw-plugin",
-      "summary": "Session assignment, session import, and workspace path subtitles for DeepSeek Harness",
-      "description": "Session assignment, session import, and workspace path subtitles for DeepSeek Harness",
-      "author": {
-        "name": "httpsea",
-        "url": "https://www.npmjs.com/~httpsea"
-      },
-      "license": "MIT",
-      "tags": [
-        "sessions",
-        "workspaces",
-        "session-import"
-      ],
-      "version": "1.5.2",
-      "package": "dsh-lmw-plugin",
-      "entry": {
-        "id": "lmw-plugin",
-        "name": "dsh-lmw-plugin",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/Bemo12/dsh-lmw-plugin#readme",
-      "repository": "https://github.com/Bemo12/dsh-lmw-plugin",
-      "icon": "https://avatars.githubusercontent.com/Bemo12?size=96",
-      "stars": 0,
-      "publishedAt": "2026-12-17T05:04:04.572Z",
-      "updatedAt": "2026-12-17T05:04:04.572Z"
-    },
-    {
       "id": "local-history",
       "origin": "community",
       "name": "dsh-local-history",
@@ -17815,6 +17847,39 @@
       "stars": 0,
       "publishedAt": "2026-12-08T11:31:12.936Z",
       "updatedAt": "2026-12-08T11:31:12.936Z"
+    },
+    {
+      "id": "metaontic-image",
+      "origin": "community",
+      "name": "dsh-metaontic-image",
+      "summary": "MetaOntic Image adds image generation and editing to DeepSeek Harness with cloud providers and local ComfyUI.",
+      "description": "MetaOntic Image adds image generation and editing to DeepSeek Harness with cloud providers and local ComfyUI.",
+      "author": {
+        "name": "wxsimon2022",
+        "url": "https://www.npmjs.com/~wxsimon2022"
+      },
+      "license": "MIT",
+      "tags": [
+        "ai-agent",
+        "image-generation",
+        "ai-image-generation",
+        "multimodal",
+        "gemini"
+      ],
+      "version": "0.0.11",
+      "package": "dsh-metaontic-image",
+      "entry": {
+        "id": "metaontic-image",
+        "name": "dsh-metaontic-image",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/wxsimon2022/dsh-metaontic-image",
+      "repository": "https://github.com/wxsimon2022/dsh-metaontic-image",
+      "icon": "https://avatars.githubusercontent.com/wxsimon2022?size=96",
+      "stars": 0,
+      "publishedAt": "2026-12-19T05:45:37.445Z",
+      "updatedAt": "2026-12-19T05:45:37.445Z"
     },
     {
       "id": "metaontic-video",
@@ -17996,7 +18061,7 @@
         "remote-control",
         "headless"
       ],
-      "version": "0.5.204",
+      "version": "0.5.205",
       "package": "dsh-mobile-plugin",
       "entry": {
         "id": "mobile-plugin",
@@ -18008,8 +18073,8 @@
       "repository": "https://github.com/WNLUO/dsh-mobile-plugin",
       "icon": "https://avatars.githubusercontent.com/WNLUO?size=96",
       "stars": 0,
-      "publishedAt": "2026-12-18T19:59:03.789Z",
-      "updatedAt": "2026-12-18T19:59:03.789Z"
+      "publishedAt": "2026-12-19T07:33:46.451Z",
+      "updatedAt": "2026-12-19T07:33:46.451Z"
     },
     {
       "id": "motion",
@@ -18625,39 +18690,6 @@
       "updatedAt": "2026-12-18T15:42:42.619Z"
     },
     {
-      "id": "project-flow",
-      "origin": "community",
-      "name": "dsh-project-flow",
-      "summary": "Delivery control for AI agents: exit-code checks decide the verdict, exact rollback, spend capped before each call.",
-      "description": "Delivery control for AI agents: exit-code checks decide the verdict, exact rollback, spend capped before each call.",
-      "author": {
-        "name": "liushi61111",
-        "url": "https://www.npmjs.com/~liushi61111"
-      },
-      "license": "PolyForm-Small-Business-1.0.0",
-      "tags": [
-        "workflow",
-        "four-stage",
-        "completion-evidence",
-        "ai-agent",
-        "verification"
-      ],
-      "version": "0.18.5",
-      "package": "dsh-project-flow",
-      "entry": {
-        "id": "project-flow",
-        "name": "dsh-project-flow",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/LiuShi611/dsh-project-flow",
-      "repository": "https://github.com/LiuShi611/dsh-project-flow",
-      "icon": "https://avatars.githubusercontent.com/LiuShi611?size=96",
-      "stars": 0,
-      "publishedAt": "2026-12-15T10:21:34.519Z",
-      "updatedAt": "2026-12-15T10:21:34.519Z"
-    },
-    {
       "id": "prompt-history",
       "origin": "community",
       "name": "dsh-prompt-history",
@@ -18741,7 +18773,7 @@
         "multi-agent",
         "group-room"
       ],
-      "version": "1.0.33",
+      "version": "1.0.37",
       "package": "dsh-quay-bot",
       "entry": {
         "id": "quay-bot",
@@ -18753,8 +18785,8 @@
       "repository": "https://github.com/kdczyz/dsh-bot",
       "icon": "https://avatars.githubusercontent.com/kdczyz?size=96",
       "stars": 0,
-      "publishedAt": "2026-12-18T20:13:59.645Z",
-      "updatedAt": "2026-12-18T20:13:59.645Z"
+      "publishedAt": "2026-12-19T07:59:04.418Z",
+      "updatedAt": "2026-12-19T07:59:04.418Z"
     },
     {
       "id": "reading-inbox",
@@ -19400,6 +19432,72 @@
       "updatedAt": "2026-12-18T15:00:48.105Z"
     },
     {
+      "id": "video-gen",
+      "origin": "community",
+      "name": "dsh-video-gen",
+      "summary": "Bring text-to-video and image-to-video generation to DeepSeek Harness — DashScope Wanx, Volcengine/Doubao Seedance, G…",
+      "description": "Bring text-to-video and image-to-video generation to DeepSeek Harness — DashScope Wanx, Volcengine/Doubao Seedance, Google Veo, OpenAI Sora & compatible relays.",
+      "author": {
+        "name": "yangwudi",
+        "url": "https://www.npmjs.com/~yangwudi"
+      },
+      "license": "MIT",
+      "tags": [
+        "ai-agent",
+        "video-generation",
+        "text-to-video",
+        "image-to-video",
+        "sora"
+      ],
+      "version": "0.2.4",
+      "package": "dsh-video-gen",
+      "entry": {
+        "id": "video-gen",
+        "name": "dsh-video-gen",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/Yang-wudi/dsh-video-gen#readme",
+      "repository": "https://github.com/Yang-wudi/dsh-video-gen",
+      "icon": "https://avatars.githubusercontent.com/Yang-wudi?size=96",
+      "stars": 0,
+      "publishedAt": "2026-09-12T17:29:52.297Z",
+      "updatedAt": "2026-09-12T17:29:52.297Z"
+    },
+    {
+      "id": "vision-recognizer",
+      "origin": "community",
+      "name": "dsh-vision-recognizer",
+      "summary": "Adaptive image routing for DeepSeek Harness: pass images directly to native multimodal models and transcribe them onl…",
+      "description": "Adaptive image routing for DeepSeek Harness: pass images directly to native multimodal models and transcribe them only for text-only models.",
+      "author": {
+        "name": "kaixinbaba1002",
+        "url": "https://www.npmjs.com/~kaixinbaba1002"
+      },
+      "license": "MIT",
+      "tags": [
+        "vision",
+        "multimodal",
+        "image",
+        "image-understanding",
+        "ocr"
+      ],
+      "version": "0.2.0",
+      "package": "dsh-vision-recognizer",
+      "entry": {
+        "id": "vision-recognizer",
+        "name": "dsh-vision-recognizer",
+        "config": {}
+      },
+      "verified": false,
+      "homepage": "https://github.com/kaixinbaba/dsh-vision-recognizer#readme",
+      "repository": "https://github.com/kaixinbaba/dsh-vision-recognizer",
+      "icon": "https://avatars.githubusercontent.com/kaixinbaba?size=96",
+      "stars": 0,
+      "publishedAt": "2026-08-21T02:27:15.770Z",
+      "updatedAt": "2026-08-21T02:27:15.770Z"
+    },
+    {
       "id": "visualization",
       "origin": "community",
       "name": "dsh-visualization",
@@ -19520,39 +19618,6 @@
       "stars": 0,
       "publishedAt": "2026-12-17T02:33:33.030Z",
       "updatedAt": "2026-12-17T02:33:33.030Z"
-    },
-    {
-      "id": "web-search-zhipu",
-      "origin": "community",
-      "name": "dsh-web-search-zhipu",
-      "summary": "GLM (Zhipu bigmodel) web search provider for DeepSeek Harness: native web_search via the Anthropic-compatible Message…",
-      "description": "GLM (Zhipu bigmodel) web search provider for DeepSeek Harness: native web_search via the Anthropic-compatible Messages API, with GLM response-format translation.",
-      "author": {
-        "name": "rickyma0113",
-        "url": "https://www.npmjs.com/~rickyma0113"
-      },
-      "license": "MIT",
-      "tags": [
-        "web-search",
-        "glm",
-        "zhipu",
-        "bigmodel",
-        "search-provider"
-      ],
-      "version": "0.1.0",
-      "package": "dsh-web-search-zhipu",
-      "entry": {
-        "id": "web-search-zhipu",
-        "name": "dsh-web-search-zhipu",
-        "config": {}
-      },
-      "verified": false,
-      "homepage": "https://github.com/PartinGQAQ/dsh-web-search-zhipu#readme",
-      "repository": "https://github.com/PartinGQAQ/dsh-web-search-zhipu",
-      "icon": "https://avatars.githubusercontent.com/PartinGQAQ?size=96",
-      "stars": 0,
-      "publishedAt": "2026-08-28T07:24:07.187Z",
-      "updatedAt": "2026-08-28T07:24:07.187Z"
     },
     {
       "id": "workbuddy-theme",
